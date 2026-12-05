@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#197cc4">
+  <title>Animais disponíveis | Patas Solidárias</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/publico/estilo.css">
+  <script src="/publico/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="top"><div class="toolbar">
+      <a class="brand" href="/" aria-label="Patas Solidárias, início"><span class="paw" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Patas Solidárias</span></a>
+      <form class="search" action="/animais" role="search">
+        <button aria-label="Buscar animais" type="submit"><span class="lens" aria-hidden="true"></span></button>
+        <input type="search" name="q" aria-label="Buscar por nome, espécie ou cidade" maxlength="150" placeholder="Busque por animal ou cidade">
+      </form>
+      <nav aria-label="Menu principal"><a href="/">Sobre o projeto</a><a href="/animais">Animais disponíveis</a><a class="top-cta" href="/cadastro">Cadastrar animal</a></nav>
+    </div></header>
+  <main id="conteudo">
+    <div class="subhead"><div class="wrap">
+        <a class="back" href="/">← Patas Solidárias</a><h1>Animais disponíveis para adoção</h1>
+        <nav class="tabs" aria-label="Páginas do projeto"><a href="/">Sobre</a><a href="/animais" aria-current="page">Animais para adoção</a><a href="/cadastro">Cadastro de animal</a></nav>
+      </div></div>
+    <section class="wrap gallery" aria-label="Listagem para adoção">
+      <p id="aviso" role="status"></p>
+      <div class="list-top"><h2 id="total">Animais cadastrados</h2>
+        <label class="filter">Espécie <select id="filtro"><option value="">Todas</option><option>Cachorro</option><option>Gato</option><option>Outro</option></select></label>
+      </div>
+      <p id="resumo-busca" hidden>Resultados para <strong></strong> · <a href="/animais">Limpar busca</a></p>
+      <div id="lista" class="cards" aria-live="polite"></div>
+      <template id="modelo">
+<article class="card">
+<img class="animal-foto">
+<div>
+<p class="animal-tipo eyebrow">
+</p>
+<h3>
+</h3>
+<p class="meta">
+</p>
+<p class="bio">
+</p>
+<button type="button" class="interest">Tenho interesse 
+</button>
+</div>
+</article>
+</template>
+      <dialog id="dialogo" aria-labelledby="dt">
+<form id="interesse">
+<h2 id="dt">
+</h2>
+<p>Deixe um contato para o responsável pelo animal.</p>
+<label>Seu nome<input name="nome" maxlength="100" autocomplete="name" required>
+</label>
+<label>Seu e-mail<input name="email" type="email" maxlength="254" autocomplete="email" required>
+</label>
+<p role="status" class="msg"></p>
+<div class="actions">
+<button class="btn">Registrar interesse</button>
+<button type="button" id="fechar">Fechar</button>
+</div>
+</form>
+</dialog>
+    </section>
+  </main>
+  <footer><div class="wrap foot-content"><div><a class="brand" href="/" aria-label="Patas Solidárias, início"><span class="paw" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Patas Solidárias</span></a><p>Projeto acadêmico de Web Standards<br>Guarulhos, São Paulo</p></div>
+       <nav aria-label="Links do rodapé"><strong>O projeto</strong><a href="/">Sobre o Patas Solidárias</a><a href="/#como-adotar">Como adotar</a></nav>
+       <nav aria-label="Links para adoção"><strong>Adoção</strong><a href="/animais">Conhecer os animais</a><a href="/cadastro">Cadastrar um animal</a></nav></div></footer>
+</body>
+</html>

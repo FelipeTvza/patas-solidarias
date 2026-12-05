@@ -1,0 +1,9 @@
+{
+  "name": "patas-solidarias",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Projeto acadêmico de adoção responsável de animais",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node servidor.js", "banco": "node consultar.js" }
+}
